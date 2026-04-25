@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@tarin/lgtm-cli": "^1.2.0"
+  }
+}

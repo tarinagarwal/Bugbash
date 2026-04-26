@@ -1,0 +1,6 @@
+src/
+*.txt
+*.tgz
+tsconfig.json
+node_modules/
+.git/

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -ExecutionPolicy Bypass -File push.ps1)",
+      "Bash(powershell -ExecutionPolicy Bypass -Command \"& { . .\\\\push.ps1 }\")",
+      "Bash(powershell -ExecutionPolicy Bypass -Command \"\\(Get-Content push.ps1 -Raw\\) -replace '\\\\u2014', '-' | Set-Content push.ps1 -Encoding UTF8\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File push_readme.ps1)",
+      "Bash(ls \"g:/New folder \\(5\\)/\"*.png \"g:/New folder \\(5\\)/\"*.jpg \"g:/New folder \\(5\\)/\"*.jpeg \"g:/New folder \\(5\\)/\"*.gif \"g:/New folder \\(5\\)/\"*.webp \"g:/New folder \\(5\\)/\"*.svg)"
+    ]
+  }
+}

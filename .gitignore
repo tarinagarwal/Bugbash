@@ -1,0 +1,23 @@
+﻿# Dependencies
+node_modules/
+
+# Per-tool build output. lgtm-action/dist IS committed because the published
+# Action needs the bundled JS at runtime - see GitHub's docs on JavaScript
+# Actions. Everything else is generated.
+client/dist/
+server/dist/
+lgtm-cli/dist/
+
+# Environment files - NEVER commit. Live secrets live here.
+.env
+.env.*
+*/.env
+*/.env.*
+**/.env
+**/.env.*
+
+# Editor / OS noise
+.DS_Store
+.vscode/
+.idea/
+*.log
